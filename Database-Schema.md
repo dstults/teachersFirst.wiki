@@ -32,19 +32,19 @@ INSERT INTO members (loginName, passwordHash, displayName, birthdate, gender, in
 UPDATE members SET passwordHash = SHA1('password') WHERE (id = 1);
 
 CREATE TABLE appointments (
-  recID               INT               NOT NULL AUTO_INCREMENT,
-  studentID           INT               NOT NULL,
-  instructorID        INT               NOT NULL,
-  startTime           DATETIME          NULL NOT NULL,
-  endTime             DATETIME          NULL NOT NULL,
-  PRIMARY KEY (recID)
+    recID               INT               NOT NULL AUTO_INCREMENT,
+    studentID           INT               NOT NULL,
+    instructorID        INT               NOT NULL,
+    startTime           DATETIME          NULL NOT NULL,
+    endTime             DATETIME          NULL NOT NULL,
+    PRIMARY KEY (recID)
 );
 
 CREATE TABLE openings (
-  recID               INT               NOT NULL AUTO_INCREMENT,
-  instructorID        INT               DEFAULT NULL,
-  startTime           DATETIME          NULL DEFAULT NULL,
-  endTime             DATETIME          NULL DEFAULT NULL,
-  PRIMARY KEY (recID)
+    recID               INT               NOT NULL AUTO_INCREMENT,
+    instructorID        INT               DEFAULT NULL,
+    startTime           DATETIME          NULL DEFAULT NULL,
+    endTime             DATETIME          NULL DEFAULT NULL,
+    PRIMARY KEY (recID)
 );
 ```
