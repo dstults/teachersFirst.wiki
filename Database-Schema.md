@@ -1,4 +1,8 @@
 ```
+-- Default Admin Account (be sure to change the password):
+CREATE USER 'teachersFirst'@'%' IDENTIFIED BY 'teachersFirst';
+GRANT ALL PRIVILEGES ON *.* to 'teachersFirst'@'%' WITH GRANT OPTION;
+
 CREATE TABLE mercer.members (
     recID               INT               NOT NULL AUTO_INCREMENT,
     loginName           VARCHAR(40)       NOT NULL,
