@@ -8,12 +8,12 @@ CREATE TABLE members (
     loginName           VARCHAR(40)       NOT NULL,
     passwordHash        CHAR(40)          NOT NULL,
     displayName         VARCHAR(60)       NOT NULL,
-    birthdate           DATE              NULL DEFAULT NULL,
-    gender              VARCHAR(1)        NULL DEFAULT NULL,
-    instructorNotes     VARCHAR(800)      NULL DEFAULT NULL,
-    phone1              VARCHAR(20)       NULL DEFAULT NULL,
-    phone2              VARCHAR(20)       NULL DEFAULT NULL,
-    email               VARCHAR(40)       NULL DEFAULT NULL,
+    birthdate           DATE              NOT NULL,
+    gender              VARCHAR(1)        NOT NULL,
+    instructorNotes     VARCHAR(800)      NOT NULL,
+    phone1              VARCHAR(20)       NOT NULL,
+    phone2              VARCHAR(20)       NOT NULL,
+    email               VARCHAR(40)       NOT NULL,
     isStudent           TINYINT(1)        NOT NULL DEFAULT 0,
     isInstructor        TINYINT(1)        NOT NULL DEFAULT 0,
     isAdmin             TINYINT(1)        NOT NULL DEFAULT 0,
@@ -35,16 +35,16 @@ CREATE TABLE appointments (
     recID               INT               NOT NULL AUTO_INCREMENT,
     studentID           INT               NOT NULL,
     instructorID        INT               NOT NULL,
-    startTime           DATETIME          NULL NOT NULL,
-    endTime             DATETIME          NULL NOT NULL,
+    startTime           DATETIME          NOT NULL,
+    endTime             DATETIME          NOT NULL,
     PRIMARY KEY (recID)
 );
 
 CREATE TABLE openings (
     recID               INT               NOT NULL AUTO_INCREMENT,
-    instructorID        INT               DEFAULT NULL,
-    startTime           DATETIME          NULL DEFAULT NULL,
-    endTime             DATETIME          NULL DEFAULT NULL,
+    instructorID        INT               NOT NULL,
+    startTime           DATETIME          NOT NULL,
+    endTime             DATETIME          NOT NULL,
     PRIMARY KEY (recID)
 );
 ```
