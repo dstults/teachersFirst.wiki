@@ -18,6 +18,7 @@ CREATE TABLE members (
     loginName           VARCHAR(40)       NOT NULL,
     passwordHash        CHAR(40)          NOT NULL,
     displayName         VARCHAR(60)       NOT NULL,
+    credits             FLOAT             NOT NULL,
     birthdate           DATE              NOT NULL,
     gender              VARCHAR(1)        NOT NULL,
     instructorNotes     VARCHAR(800)      NOT NULL,
