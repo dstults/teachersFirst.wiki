@@ -58,4 +58,22 @@ CREATE TABLE openings (
     endTime             DATETIME          NOT NULL,
     PRIMARY KEY (recID)
 );
+
+CREATE TABLE services (
+    recID               INT               NOT NULL AUTO_INCREMENT,
+    name                VARCHAR(45)       NOT NULL,
+    description         VARCHAR(200)      NOT NULL,
+    instructors         VARCHAR(45)       NOT NULL,
+    PRIMARY KEY (recID)
+);
+
+
+CREATE TABLE events (
+    recID               INT               NOT NULL AUTO_INCREMENT,
+    operator            INT               NOT NULL,
+    date                DATETIME          NOT NULL,
+    message             VARCHAR           NOT NULL,
+    PRIMARY KEY (recID)
+);
+
 ```
