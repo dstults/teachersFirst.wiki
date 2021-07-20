@@ -1,7 +1,17 @@
 ```
--- Default Admin Account (be sure to change the password):
-CREATE USER 'teachersFirst'@'%' IDENTIFIED BY 'teachersFirst';
+
+CREATE DATABASE teachersFirst;
+USE teachersFirst;
+
+-- Default Admin Account (be sure to change the password 'abcDEF123'):
+CREATE USER 'teachersFirst'@'%' IDENTIFIED BY 'abcDEF123';
 GRANT ALL PRIVILEGES ON *.* to 'teachersFirst'@'%' WITH GRANT OPTION;
+
+CREATE TABLE keepalive (
+    recID               INT               NOT NULL AUTO_INCREMENT,
+    PRIMARY KEY (recId)
+);
+INSERT INTO keepalive VALUES ();
 
 CREATE TABLE members (
     recID               INT               NOT NULL AUTO_INCREMENT,
