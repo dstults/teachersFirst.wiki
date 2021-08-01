@@ -1,4 +1,12 @@
 ```
+Updates:
+ALTER TABLE teachersFirst.members ADD isDeleted TINYINT(1) DEFAULT 0 NOT NULL;
+
+
+
+```
+
+```
 
 CREATE DATABASE teachersFirst;
 USE teachersFirst;
