@@ -24,7 +24,8 @@ INSERT INTO keepalive VALUES ();
 CREATE TABLE members (
     recID               INT               NOT NULL AUTO_INCREMENT,
     loginName           VARCHAR(40)       NOT NULL,
-    passwordHash        CHAR(40)          NOT NULL,
+    passwordHash        CHAR(40)          DEFAULT NULL,
+    token               CHAR(40)          DEFAULT NULL,
     displayName         VARCHAR(60)       NOT NULL,
     credits             FLOAT             NOT NULL,
     birthdate           DATE              NOT NULL,
