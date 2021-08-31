@@ -1,8 +1,7 @@
 
 # About
 
-See the readme.md on the home page of the project:
-- https://github.com/dstults/teachersFirst
+[Please visit the repository home page.](https://github.com/dstults/teachersFirst)
 
 # Installation - Hardware/Cloud Deployment
 
