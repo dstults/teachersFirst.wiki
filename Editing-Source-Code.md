@@ -29,6 +29,6 @@ You'll need an IDE to edit the code and some way of building it when you're read
 ??? choco install git
 ```
 
-## Building on Mac:
+## Building on Mac/Linux:
 
-Process is about the same, just do the Mac equivalents (you should have a much more powerful CLI to begin with for this).
+Process is about the same, only you can skip step 0 and use Mac's/your-Linux-distro's built-in installer.
