@@ -5,9 +5,9 @@
 
 # Installation
 
-- [Bare Metal](../../wiki/Installation,-Bare-Metal)
-- [Cloud](../../wiki/Installation,-Cloud)
-- [Container / Docker](../../wiki/Installation,-Docker)
+- [Bare Metal](Installation,-Bare-Metal)
+- [Cloud](wiki/Installation,-Cloud)
+- [Container / Docker](Installation,-Docker)
 
 # Editing the Source Code:
 
