@@ -1,3 +1,8 @@
+# TODO:
+- Note 1: The "???"s are there because I haven't finished this and am guessing the commands.
+- Note 2: Need to install tomcat?
+
+# Instructions
 
 You'll need an IDE to edit the code and some way of building it when you're ready.
 
@@ -7,9 +12,6 @@ You'll need an IDE to edit the code and some way of building it when you're read
 ## Building on Windows:
 0. Install Chocolatey (all the instructions will assume you did this, though you can Google how to do each step without):
 - https://chocolatey.org/install
-
-Note 1: The "???"s are there because I haven't finished this and am guessing the command.
-Note 2: Need to install tomcat?
 
 1. Install OpenJDK 11:
 ```
