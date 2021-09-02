@@ -7,23 +7,7 @@
 
 - [Bare Metal](../../wiki/Installation,-Bare-Metal)
 - [Cloud](../../wiki/Installation,-Cloud)
-- [Docker](../../wiki/Installation,-Docker)
-
-# Containerization
-
-This is my preferred method.
-
-0. If you're building for ARM, there are no official Tomcat7 releases, just build up from a raw Ubuntu base and add Tomcat7 and OpenJDK 10 or 11.
-
-1. Share data folders xyz...
-
-2. Publish ports xyz...
-
-3. The script(s) should look like ...
-
-4. Place config file in ...
-
-5. Run the database container and then run the tomcat container.
+- [Container / Docker](../../wiki/Installation,-Docker)
 
 # Editing the Source Code:
 
