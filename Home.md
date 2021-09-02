@@ -3,34 +3,11 @@
 
 [Please visit the repository home page.](https://github.com/dstults/teachersFirst)
 
-# Installation - Hardware/Cloud Deployment
+# Installation
 
-1. Install MariaDB, Java 11 and Tomcat 7 on your favorite Linux distro.
-
-2. To set up SQL database, run this command to set the password and to make it more secure:
-```
-...
-```
-Next run this script, replacing xyz with your password:
-```
-...
-```
-
-3. (optional but highly recommended) Set up the Apache Tomcat manager for easy updates to your app. The official instructions are nightmare sauce. I will give better instructions at a later date. I have offered a better unofficial guide below the official one.
-- https://tomcat.apache.org/tomcat-7.0-doc/manager-howto.html
-- https://www.baeldung.com/tomcat-manager-app
-
-4. Download the latest release here:
-- https://github.com/dstults/teachersFirst/releases
-
-5. Modify this json file to your liking, save as config.json, and upload to [path]:
-```
-{
-ALL YOUR CONFIGS
-}
-```
-
-5. Connect to http(s)://(yourserver)/manager/html and input your password to upload the servlet that you just downloaded.
+- [Bare Metal](../../wiki/Installation,-Bare-Metal)
+- [Cloud](../../wiki/Installation,-Cloud)
+- [Docker](../../wiki/Installation,-Docker)
 
 # Containerization
 
