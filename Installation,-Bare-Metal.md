@@ -1,11 +1,32 @@
 TODO: Finish this
 
-1) Install Ubunutu or your favorite version of Linux.
+# Linux Instructions
 
-2) Install Tomcat9, Java11.
+1. Install MariaDB, Java 11 and Tomcat 9 on your favorite Linux distro.
 
-3) Download the war file, place in the webapps directory as the root WAR file.
-- Use the vanilla Tomcat manager app to help with this.
-- If you need configuration help, go _to this page_.
+2. To set up SQL database, run this command to set the password and to make it more secure:
+```
+...
+```
+Next run this script, replacing xyz with your password:
+```
+...
+```
 
-4) Make sure your ports are being forwarded to the outside world, congratulations, you're done.
+3. (optional but highly recommended) Set up the Apache Tomcat manager for easy updates to your app. The official instructions are nightmare sauce. I will give better instructions at a later date. I have offered a better unofficial guide below the official one.
+- https://tomcat.apache.org/tomcat-7.0-doc/manager-howto.html
+- https://www.baeldung.com/tomcat-manager-app
+( Note, when connecting to your manager, the link will look something like this: ```http(s)://(yourserver)/manager/html``` )
+
+4. Download the latest release here (the "ROOT.war" file) and install to your Tomcat webapps directory:
+- https://github.com/dstults/teachersFirst/releases
+
+5. Modify this json file to your liking, save as config.json, and place in [path]:
+```
+{
+ALL YOUR CONFIGS
+}
+```
+
+## Troubleshooting:
+- Make sure your ports are being forwarded to the outside world
