@@ -15,9 +15,9 @@ sudo apt update -y
 sudo apt upgrade -y
 
 echo === Installing Apache Tomcat and built-in manager...
-sudo apt install tomcat9 tomcat9-admin tomcat9-docs
+sudo apt install -y tomcat9 tomcat9-admin tomcat9-docs
 
-# Once you've set up your EFS with all the needed files, you can uncomment these:
+# Once you've set up your EFS/EBS with all the needed files, you can uncomment these:
 
 #echo === Copying over user configuration (for manager access)
 #sudo cp /var/efs/scripts/tomcat-users.xml /etc/tomcat9
