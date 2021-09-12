@@ -1,5 +1,11 @@
 # How to fix some common errors:
 
+## How to check if it's actually listening or what port it's listening on?
+
+```sudo netstat -ltnp```
+
+You might need to install ```net-tools```.
+
 ## Reference to an app's context.xml that doesn't exist?
 
 It might be referring to /etc/tomcat9/Catalina/localhost/{app_in_question}.xml
