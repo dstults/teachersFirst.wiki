@@ -18,11 +18,9 @@ It might be referring to /etc/tomcat9/Catalina/localhost/{app_in_question}.xml
 
 ## Purging Tomcat before Reinstalling
 
-Tomcat does not like being purged, if you completely delete everything (including the share folder) and reinstall, it will break on launch.
+Tomcat does not like being purged, if you miss anything, it will break on launch with any of a variety of unclear reasons.
 
-Yet keeping the share folder gets you confusing errors after you reinstall and (fail to) run Tomcat. Internet searches will actively mislead you.
-
-The best solution is to reinstall Ubuntu/make a new EC2 instance.
+Internet searches will actively mislead you on the causes.
 
 ```
 sudo apt remove --purge tomcat9 tomcat9-admin tomcat9-common tomcat9-docs
