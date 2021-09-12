@@ -34,10 +34,11 @@ This is my preferred method.
 ```
 RUN apt update && \
 	apt upgrade -y && \
-	apt install net-tools iputils-ping -y && \
-	apt install curl -y && \
-	apt install openjdk-11-jre openjdk-11-jre-headless -y && \
-	apt install tomcat9 -y
+	apt install -y net-tools iputils-ping curl && \
+	apt install -y tomcat9 tomcat9-admin tomcat9-docs
+
+# DOUBLE-CHECK: Shouldn't need this because the tomcat9 should install it as a dependency
+#	apt install openjdk-11-jre openjdk-11-jre-headless -y && \
 
 RUN ln -s /etc/tomcat9 /usr/share/tomcat9/conf && \
 	mkdir /usr/share/tomcat9/temp
