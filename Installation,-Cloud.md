@@ -14,6 +14,9 @@ echo === Running apt update & upgrade...
 sudo apt update -y
 sudo apt upgrade -y
 
+# If you need to do debugging, usually on a first install:
+#sudo apt install net-tools
+
 echo === Installing Apache Tomcat and built-in manager...
 sudo apt install -y tomcat9 tomcat9-admin tomcat9-docs
 
