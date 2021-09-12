@@ -13,7 +13,7 @@ Yet keeping the share folder gets you confusing errors after you reinstall and (
 The best solution is to reinstall Ubuntu/make a new EC2 instance.
 
 ```
-sudo apt remove --purge tomcat9
+sudo apt remove --purge tomcat9 tomcat9-admin tomcat9-common tomcat9-docs
 sudo rm -rf /etc/tomcat9
 sudo rm -rf /var/lib/tomcat9
 sudo rm -rf /var/log/tomcat9
