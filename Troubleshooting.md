@@ -23,7 +23,7 @@ Tomcat does not like being purged, if you miss anything, it will break on launch
 Internet searches will actively mislead you on the causes.
 
 ```
-sudo apt remove --purge tomcat9 tomcat9-admin tomcat9-common tomcat9-docs
+sudo apt remove -y --purge tomcat9 tomcat9-admin tomcat9-common tomcat9-docs
 sudo rm -rf /etc/tomcat9
 sudo rm -rf /var/lib/tomcat9
 sudo rm -rf /var/log/tomcat9
