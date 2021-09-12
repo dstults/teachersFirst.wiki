@@ -53,19 +53,17 @@ pipeline {
 ```
 #!/bin/bash
 if [ $1 = "main" ]; then
-    $path = "funteachers.org"
+    export DOMAIN_URL="funteachers.org"
 elif [ $1 = "dev" ]; then
-    $path = "demo.funteachers.org"
+    export DOMAIN_URL="demo.funteachers.org"
 else
     echo ERROR: Unknown branch [ $1 ], aborting!
     exit 1
 fi
 
 echo SCRIPT: Deploying branch [ $1 ] to [ $path ] ...
-#ssh ubuntu@$path -i ./cloud.pem systemctl stop tomcat9.service    # restart when finished is enough
-#scp ubuntu@$path:/var/some_service/events -i ../cloud.pem ./logs/  # get logs
-scp -i ../cloud.pem $PWD/target/ROOT.war ubuntu@$path:/tmp
-ssh -i ../cloud.pem ubuntu@$path sudo mv /tmp/ROOT.war /var/lib/tomcat9/webapps/ROOT.war
-ssh -i ../cloud.pem ubuntu@$path sudo systemctl restart tomcat9.service
+scp -i ../cloud.pem $PWD/target/ROOT.war ubuntu@$DOMAIN_URL:/tmp
+ssh -i ../cloud.pem ubuntu@$DOMAIN_URL sudo mv /tmp/ROOT.war /var/lib/tomcat9/webapps/ROOT.war
+ssh -i ../cloud.pem ubuntu@$DOMAIN_URL sudo systemctl restart tomcat9.service
 echo SCRIPT: Deployment complete!
 ```
