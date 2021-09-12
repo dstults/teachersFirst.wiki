@@ -3,6 +3,12 @@
 ## How to check if it's actually listening or what port it's listening on?
 
 ```sudo netstat -ltnp```
+- -l = Listening
+- -t = TCP
+- -n = show Numbers
+- -p = program name (needs sudo)
+
+You're specifically looking for the program "Java" running on any of ports 80, 8080, 443 and/or 8443.
 
 You might need to install ```net-tools```.
 
