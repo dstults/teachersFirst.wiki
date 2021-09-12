@@ -2,13 +2,16 @@ TODO: Finish this
 
 # Linux Instructions
 
-1. Install MariaDB, Java 11 and Tomcat 9 on your favorite Linux distro.
+1. Install MariaDB and Tomcat 9 on your favorite Linux distro.
+```
+sudo apt install mariadb-server tomcat9 tomcat9-admin tomcat9-docs
+```
 
 2. To set up SQL database, run this command to set the password and to make it more secure:
 ```
-...
+sudo mysql_secure_installation
 ```
-Next run this script, replacing xyz with your password:
+Next add the following section to your ```/etc/tomcat9/tomcat_users.xml``` to set up accounts for the manager:
 ```
 ...
 ```
