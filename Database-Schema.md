@@ -6,6 +6,9 @@ ALTER TABLE teachersFirst.members ADD isDeleted TINYINT(1) DEFAULT 0 NOT NULL;
 
 ```
 
+Note the commands to create a new user, the default root user is normally not accessible by JDBC.
+
+
 ```
 
 CREATE DATABASE teachersFirst;
