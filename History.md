@@ -5,7 +5,7 @@
 
 ### Student Appointment Scheduler
 ![image](https://user-images.githubusercontent.com/20900852/134789448-7f56401f-9d64-4ddc-882e-a61c4af8c8b8.png)
-![image](https://user-images.githubusercontent.com/20900852/134789419-23ea843f-3d95-49db-8a0b-b792dd981394.png)
+![image](https://user-images.githubusercontent.com/20900852/134806652-c887187c-abff-41fb-ba2f-bbdb26b52f2b.png)
 
 
 ### Batch Appointment Creator
